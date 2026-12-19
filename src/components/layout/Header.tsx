@@ -11,7 +11,7 @@ import { cn } from "@/lib/utils";
 
 type NavLink = { label: string; href: string; description?: string };
 
-export function Header({ productLinks }: { productLinks: NavLink[] }) { {
+export function Header({ productLinks }: { productLinks: NavLink[] }) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openMobileSection, setOpenMobileSection] = useState<string | null>(null);
