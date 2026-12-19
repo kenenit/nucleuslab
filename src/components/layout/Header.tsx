@@ -5,11 +5,13 @@ import { createPortal } from "react-dom";
 import Link from "next/link";
 import { ChevronDown, Menu, X, Moon, Sun, ArrowRight } from "lucide-react";
 import { Logo } from "@/components/ui/Logo";
-import { serviceLinks, productLinks, aboutLinks } from "@/data/nav";
+import { serviceLinks, aboutLinks } from "@/data/nav";
 import { useTheme } from "./ThemeProvider";
 import { cn } from "@/lib/utils";
 
-export function Header() {
+type NavLink = { label: string; href: string; description?: string };
+
+export function Header({ productLinks }: { productLinks: NavLink[] }) { {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openMobileSection, setOpenMobileSection] = useState<string | null>(null);
