@@ -106,7 +106,7 @@ export function ProductBlock({ product, reverse = false, isLast = false }: { pro
                     alt={`${product.name} screenshot ${i + 1}`}
                     fill
                     sizes="(min-width: 768px) 25vw, 50vw"
-                    className="object-contain"
+                    className="object-cover object-top"
                   />
                 </div>
               ))
