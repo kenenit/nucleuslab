@@ -15,7 +15,6 @@ import {
 import { Logo } from "@/components/ui/Logo";
 import {
   footerServiceLinks,
-  footerProductLinks,
   footerCompanyLinks,
   footerResourceLinks,
 } from "@/data/nav";
@@ -53,7 +52,13 @@ const defaultSocialLinks: FooterSocialLinks = {
   github: "",
 };
 
-export function Footer({ social }: { social: FooterSocialLinks }) {
+export function Footer({
+  social,
+  productLinks,
+}: {
+  social: FooterSocialLinks;
+  productLinks: { label: string; href: string }[];
+}) {
   const socialLinks = {
     ...defaultSocialLinks,
     ...Object.fromEntries(
@@ -148,7 +153,7 @@ export function Footer({ social }: { social: FooterSocialLinks }) {
           </div>
 
           <FooterColumn title="Services" links={footerServiceLinks} />
-          <FooterColumn title="Products" links={footerProductLinks} />
+          <FooterColumn title="Products" links={productLinks} />
           <FooterColumn title="Resources" links={footerResourceLinks} />
           <FooterColumn title="Company" links={footerCompanyLinks} />
         </div>
