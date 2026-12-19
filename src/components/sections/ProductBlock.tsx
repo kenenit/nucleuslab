@@ -99,20 +99,21 @@ export function ProductBlock({ product, reverse = false, isLast = false }: { pro
             ? screenshots.slice(0, 4).map((src, i) => (
                 <div
                   key={src}
-                  className="relative flex h-[220px] items-center justify-center overflow-hidden rounded-xl shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg sm:h-[260px]"
+                  className="relative aspect-video overflow-hidden rounded-xl border border-themed bg-surface-2 shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg"
                 >
                   <Image
                     src={src}
                     alt={`${product.name} screenshot ${i + 1}`}
                     fill
-                    className="object-cover"
+                    sizes="(min-width: 768px) 25vw, 50vw"
+                    className="object-contain"
                   />
                 </div>
               ))
             : [0, 1, 2, 3].map((i) => (
                 <div
                   key={i}
-                  className="flex h-[220px] items-center justify-center rounded-lg border border-themed bg-surface-2 text-[.7rem] text-ink-soft sm:h-[260px]"
+                  className="flex aspect-video items-center justify-center rounded-lg border border-themed bg-surface-2 text-[.7rem] text-ink-soft"
                 >
                   Screenshot {i + 1}
                 </div>
