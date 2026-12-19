@@ -94,7 +94,7 @@ export function ProductBlock({ product, reverse = false, isLast = false }: { pro
           )}
         </div>
 
-        <Reveal className={`grid grid-cols-2 gap-4 self-start ${reverse ? "md:order-1" : ""}`}>
+       <Reveal className={`grid grid-cols-2 gap-4 self-start md:sticky md:top-[100px] ${reverse ? "md:order-1" : ""}`}>
           {screenshots.length > 0
             ? screenshots.slice(0, 4).map((src, i) => (
                 <div
