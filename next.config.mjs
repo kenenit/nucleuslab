@@ -4,8 +4,7 @@ const nextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
     remotePatterns: [
-      // Add your CDN / storage domain(s) here once file uploads are wired up, e.g.:
-      // { protocol: "https", hostname: "your-bucket.s3.amazonaws.com" },
+      { protocol: "https", hostname: "*.public.blob.vercel-storage.com" },
     ],
   },
   async headers() {
